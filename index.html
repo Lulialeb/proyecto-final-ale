@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Inicio</title>
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="assets/favicon-new.png"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="./styles/style.css" />
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+  <body>
+    <header class="navbar navbar-expand-lg">
+      <div class="container-fluid page-width">
+        <a class="navbar-brand" href="index.html">
+          <img src="./assets/new-logo.svg" alt="Logo" class="logo" />
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <nav class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link current" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./pages/lista-destinos.html"
+                >Destinos</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./pages/destino.html"
+                >Destino del mes</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./pages/resenas.html">Reseñas</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link current" href="./pages/contacto.html"
+                >Contacto</a
+              >
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <!-- Seccion hero, la imagen sera de fondo y el texto estara en el medio-->
+      <section class="hero">
+        <img
+          src="./assets/sunset.webp"
+          alt="Imagen del atardecer en una playa de Tailandia"
+        />
+        <div class="overlay"></div>
+        <h1>Tu próxima aventura comienza aquí</h1>
+        <h2>
+          Organizamos viajes únicos y seguros para que vivas experiencias
+          inolvidables.
+        </h2>
+        <a href="./pages/lista-destinos.html" class="button">Ver destinos</a>
+      </section>
+      <section class="about page-width">
+        <h2 class="section-heading">Quiénes somos?</h2>
+        <p>
+          <strong>Ensignia Viajes</strong> nació con una misión clara: conectar
+          a las personas con experiencias que transformen su manera de ver el
+          mundo. Somos una agencia de viajes
+          <strong>apasionada por descubrir destinos únicos</strong>, diseñar
+          itinerarios a medida y brindar un servicio personalizado en cada etapa
+          del viaje. Con años de experiencia en el sector turístico, nuestro
+          equipo está compuesto por exploradores, organizadores y amantes de los
+          viajes que entienden lo que significa vivir una
+          <strong>aventura inolvidable.</strong>
+          Ya sea que sueñes con perderte entre montañas, relajarte frente al mar
+          o sumergirte en culturas nuevas, estamos acá para hacerlo posible.
+          Cada viaje que organizamos lleva nuestra firma: compromiso, cercanía y
+          excelencia. Porque
+          <strong>no vendemos destinos, creamos experiencias</strong> que se
+          convierten en recuerdos para toda la vida.
+        </p>
+      </section>
+      <!-- Seccion de destinos mas visitados-->
+      <section class="destinos page-width">
+        <h2 class="section-heading">Destinos mas visitados</h2>
+        <div class="destinos-container">
+          <!-- Card 1-->
+          <div class="destinos-container__item">
+            <img src="./assets/calafate.jpg" alt="Foto destacada" />
+            <div class="destinos-container__item-description">
+              <h3>El Calafate, Santa Cruz</h3>
+              <p>
+                Ubicado en la Patagonia, El Calafate es la puerta de acceso al
+                majestuoso Glaciar Perito Moreno. Ofrece paisajes de hielo,
+                lagos turquesas y una experiencia única con la naturaleza
+                austral. Ideal para los amantes de la aventura y el trekking.
+              </p>
+              <a href="./pages/destino.html" class="button">Ver mas</a>
+            </div>
+          </div>
+
+          <!-- Card 2-->
+          <div class="destinos-container__item">
+            <img src="./assets/bariloche.jpg" alt="Foto destacada" />
+            <div class="destinos-container__item-description">
+              <h3>San Carlos de Bariloche, Río Negro</h3>
+              <p>
+                Destino de ensueño en la región de los lagos andinos, Bariloche
+                ofrece cerros nevados, lagos cristalinos y una ciudad llena de
+                historia y chocolate. En invierno, es uno de los centros de
+                esquí más famosos de Sudamérica.
+              </p>
+              <a href="./pages/destino.html" class="button">Ver mas</a>
+            </div>
+          </div>
+
+          <!-- Card 3-->
+          <div class="destinos-container__item">
+            <img src="./assets/jujuy.webp" alt="Foto destacada" />
+            <div class="destinos-container__item-description">
+              <h3>Purmamarca, Jujuy</h3>
+              <p>
+                Purmamarca es un pequeño pueblo norteño famoso por el Cerro de
+                los Siete Colores. Sus calles de adobe, su cultura ancestral y
+                sus paisajes andinos conquistan a todo viajero que busca
+                autenticidad y naturaleza.
+              </p>
+              <a href="./pages/destino.html" class="button">Ver mas</a>
+            </div>
+          </div>
+
+          <!-- Card 4-->
+          <div class="destinos-container__item">
+            <img src="./assets/misiones.avif" alt="Foto destacada" />
+            <div class="destinos-container__item-description">
+              <h3>Cataratas del Iguazú, Misiones</h3>
+              <p>
+                Ubicadas en el Parque Nacional Iguazú, estas imponentes
+                cataratas son una de las Siete Maravillas Naturales del Mundo.
+                Con más de 270 saltos de agua rodeados por una exuberante selva
+                subtropical, ofrecen una experiencia única de conexión con la
+                naturaleza.
+              </p>
+              <a href="./pages/destino.html" class="button">Ver mas</a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="accordion page-width" id="accordionExample">
+        <h2 class="section-heading">FAQs</h2>
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button
+              class="accordion-button"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#collapseOne"
+              aria-expanded="true"
+              aria-controls="collapseOne"
+            >
+              ¿Qué incluye un paquete de viaje con Ensignia?
+            </button>
+          </h2>
+          <div
+            id="collapseOne"
+            class="accordion-collapse collapse show"
+            data-bs-parent="#accordionExample"
+          >
+            <div class="accordion-body">
+              Nuestros paquetes incluyen alojamiento, traslados, actividades y
+              asistencia personalizada. También podemos incluir vuelos si lo
+              necesitás. Todo se adapta a tus preferencias.
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button
+              class="accordion-button collapsed"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#collapseTwo"
+              aria-expanded="false"
+              aria-controls="collapseTwo"
+            >
+              ¿Cómo reservo un viaje?
+            </button>
+          </h2>
+          <div
+            id="collapseTwo"
+            class="accordion-collapse collapse"
+            data-bs-parent="#accordionExample"
+          >
+            <div class="accordion-body">
+              Podés reservar directamente desde nuestra web, por WhatsApp o
+              completando nuestro formulario de contacto. Uno de nuestros
+              asesores te va a responder en menos de 24 horas.
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button
+              class="accordion-button collapsed"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#collapseThree"
+              aria-expanded="false"
+              aria-controls="collapseThree"
+            >
+              ¿Necesito visa para los destinos internacionales?
+            </button>
+          </h2>
+          <div
+            id="collapseThree"
+            class="accordion-collapse collapse"
+            data-bs-parent="#accordionExample"
+          >
+            <div class="accordion-body">
+              Depende del país al que viajes y tu nacionalidad. Nosotros te
+              informamos con anticipación sobre todos los requisitos y te
+              ayudamos con la gestión si hace falta.
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button
+              class="accordion-button collapsed"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#collapseFour"
+              aria-expanded="false"
+              aria-controls="collapseFour"
+            >
+              ¿Ofrecen promociones o descuentos?
+            </button>
+          </h2>
+          <div
+            id="collapseFour"
+            class="accordion-collapse collapse"
+            data-bs-parent="#accordionExample"
+          >
+            <div class="accordion-body">
+              Sí, lanzamos promociones por temporada, semanas temáticas y
+              beneficios por reservas anticipadas. También tenemos descuentos
+              exclusivos para quienes se suscriben a nuestro newsletter.
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="ig-posts page-width">
+        <h2 class="section-heading">Ultimos posts de nuestros clientes</h2>
+        <div class="ig-posts-container">
+          <a href="https://www.instagram.com/" class="ig-post">
+            <img src="./assets/cataratas3.webp" alt="" />
+          </a>
+          <a href="https://www.instagram.com/" class="ig-post">
+            <img src="./assets/san-andres.webp" alt="" />
+          </a>
+          <a href="https://www.instagram.com/" class="ig-post">
+            <img src="./assets/las-vegas.webp" alt="" />
+          </a>
+          <a href="https://www.instagram.com/" class="ig-post">
+            <img src="./assets/tailandia.webp" alt="" />
+          </a>
+          <a href="https://www.instagram.com/" class="ig-post">
+            <img src="./assets/margarita.webp" alt="" />
+          </a>
+          <a href="https://www.instagram.com/" class="ig-post">
+            <img src="./assets/salto-angel.webp" alt="" />
+          </a>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <img src="./assets/logo-green.svg" alt="Logo" class="logo" />
+      <!-- Seccion redes sociales-->
+      <div class="footer-redes">
+        <a href="https://www.instagram.com/"
+          ><img src="./assets/instagram.png" alt="Instagram"
+        /></a>
+        <a href="https://www.facebook.com/"
+          ><img src="./assets/facebook.png" alt="Facebook"
+        /></a>
+      </div>
+      <p class="small">Copyright © 2025 Ensignia agencia de viajes</p>
+    </footer>
+  </body>
+</html>
